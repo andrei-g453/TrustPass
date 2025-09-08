@@ -52,7 +52,7 @@ end
 
 group :test do
   gem "shoulda-matchers", "~> 6.2"
-  gem "factory_bot_rails", "~> 6.4"
+  gem "factory_bot_rails", "~> 6.5"
   gem 'faker', '~> 3.3'
   gem "webmock", "~> 3.23"
   gem 'climate_control'
